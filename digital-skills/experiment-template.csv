@@ -1,0 +1,3 @@
+module,role,hypothesis,condition,trial,input_description,metric,value,unit,notes
+05,teacher,H0: no difference,A,1,same task,rubric_score,,points,synthetic example
+05,teacher,H0: no difference,B,1,same task,rubric_score,,points,synthetic example
