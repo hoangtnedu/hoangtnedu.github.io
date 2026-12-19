@@ -1,0 +1,11 @@
+student_id,course,score,completed
+S001,AI,8,yes
+S002,AI,12,yes
+S003,AI,,no
+S003,AI,7,no
+S004,Data,9,yes
+S005,Data,6,yes
+S006,AI,5,no
+S007,Data,,yes
+S008,Data,10,yes
+S009,AI,8,yes
